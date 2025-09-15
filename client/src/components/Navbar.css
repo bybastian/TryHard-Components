@@ -1,0 +1,162 @@
+/* Navbar.css - Pure CSS styles for Navbar component */
+
+.navbar {
+  background-color: #1f2937;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #22d3ee;
+  text-decoration: none;
+  transition: color 0.15s ease-in-out;
+}
+
+.navbar-brand:hover {
+  color: #67e8f9;
+}
+
+.navbar-search {
+  flex: 1;
+  max-width: 28rem;
+  margin: 0 2rem;
+}
+
+.navbar-search input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background-color: #374151;
+  color: white;
+  border: none;
+  outline: none;
+}
+
+.navbar-search input::placeholder {
+  color: #9ca3af;
+}
+
+.navbar-search input:focus {
+  box-shadow: 0 0 0 2px #22d3ee;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-cart {
+  position: relative;
+}
+
+.navbar-cart-count {
+  position: absolute;
+  top: -0.5rem;
+  right: -0.5rem;
+  background-color: #ef4444;
+  color: white;
+  font-size: 0.75rem;
+  border-radius: 9999px;
+  height: 1.25rem;
+  width: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVG Icon Sizes */
+.navbar-main svg,
+.navbar-categories svg,
+.navbar-cart svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.navbar-link {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color 0.15s ease-in-out;
+}
+
+.navbar-link:hover {
+  color: #22d3ee;
+}
+
+.navbar-categories {
+  background-color: #374151;
+}
+
+.navbar-categories-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.navbar-categories-nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.5rem 0;
+  overflow-x: auto;
+}
+
+.navbar-category-link {
+  white-space: nowrap;
+  color: #d1d5db;
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  transition: color 0.15s ease-in-out;
+}
+
+.navbar-category-link:hover {
+  color: #22d3ee;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navbar-main {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .navbar-search {
+    margin: 0;
+    max-width: none;
+  }
+
+  .navbar-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .navbar-categories-nav {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+
+  .navbar-categories-nav {
+    gap: 0.75rem;
+  }
+
+  .navbar-category-link {
+    padding: 0.5rem 0.5rem;
+    font-size: 0.875rem;
+  }
+}

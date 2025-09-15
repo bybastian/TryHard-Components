@@ -1,0 +1,36 @@
+/* MainLayout.css */
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--battleship-gray);
+  color: white;
+  padding: 0;
+  margin: 0;
+}
+
+.main-navbar {
+  /* Navbar styles will be handled by Navbar.css */
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 0;
+}
+
+.main-footer {
+  /* Footer styles can be added here if needed */
+}
+
+/* Responsive adjustments */
+@media (min-width: 640px) {
+  .main-content {
+    padding: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    padding: 0;
+  }
+}

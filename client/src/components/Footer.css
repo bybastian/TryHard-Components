@@ -1,0 +1,28 @@
+.footer {
+  background-color: #1f2937;
+  color: #9ca3af;
+  box-shadow: inset 0 2px 4px 0 rgba(0,0,0,0.06);
+  margin-top: 3rem;
+}
+
+.footer-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.footer-title {
+  font-weight: 600;
+}
+
+.footer-subtitle {
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.footer-bottom {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
